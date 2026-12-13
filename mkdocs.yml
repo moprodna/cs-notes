@@ -1,11 +1,11 @@
 site_name: CS自学指南
-site_url: https://mop74720-commits.github.io/cs-notes/
+site_url: https://moprodna.github.io/cs-notes/
 site_author: PKUFlyingPig
 site_description: >-
   CS自学指南
 
 repo_name: cs-notes
-repo_url: https://github.com/mop74720-commits/cs-notes/
+repo_url: https://github.com/moprodna/cs-notes/
 
 copyright: Copyright &copy; 2021-present <a href="https://github.com/PKUFlyingPig" target="_blank" rel="noopener noreferrer">PKUFlyingPig</a>
 
@@ -140,7 +140,7 @@ plugins:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/mop74720-commits/cs-notes/
+      link: https://github.com/moprodna/cs-notes/
 
 nav:
   - 前言: "index.md"
